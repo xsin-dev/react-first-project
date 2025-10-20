@@ -6,6 +6,7 @@ import Plans from "./components/Plans";
 import Partners from "./components/Partners";
 import AcHub from "./components/AcHub";
 import CallToAction from "./components/CallToAction";
+import Footer from "./components/Footer";
 
 import "./App.css";
 
@@ -20,6 +21,7 @@ function App() {
       <Partners />
       <AcHub />
       <CallToAction />
+      <Footer />
     </>
   );
 }

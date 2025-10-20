@@ -11,7 +11,7 @@ const AcHub = () => {
               Explore our dedicated online resources. We've got the tips, tricks
               and online accounting know-how for business success.
             </p>
-            <button className="purple-btn main-btn">Discover what we do</button>
+            <button className="purple-btn main-btn">view hub</button>
           </div>
           <div className="ac-hub__image">
             <img src={acHubImage} alt="" className="ac-hub__img" />
